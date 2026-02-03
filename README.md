@@ -10,9 +10,12 @@
 2. The application allows users to perform CRUD operations such as creating, viewing, updating, and deleting recipes. Each recipe contains details like title, ingredients, preparation steps, and cooking time.
 3. All API endpoints are tested and documented using Postman, with proper request and response examples. The project also includes basic validation and error handling to ensure reliable API behavior.
 
-## Functionalities  (CRUD)
+## Functionalities  (CRUD) and Postman documentation for each API Endpoint
 
-- The following functionality is achieved. 
+Published Postman docs URL : 
+https://documenter.getpostman.com/view/51980519/2sBXc7LPnt
+
+- The following functionality is achieved.
   1. createRecipe: Creating a new recipe.By **PUSH** HTTP method.
   2. getAllRecipes: Retrieving all recipes.By **GET** HTTP method.
   3. getRecipeById: Retrieving a single recipe by ID. By **GET** HTTP method.
@@ -35,6 +38,10 @@
 4. Detailed documentation for each API endpoint in Postman Docs.
 5. Included sample requests and responses for each operation.
 6. Used proper error handling and validation.
+
+## 📬 API Documentation (Postman)
+
+All API endpoints for the Recipes API are fully documented using Postman and published publicly.
 
 ## Error Handling and Validation
 
