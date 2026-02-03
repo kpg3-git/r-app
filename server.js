@@ -1,12 +1,20 @@
 // starts the server on a port
 
-const connectDB = require("./config/db");
 const app = require("./app");
-const keys = require("./config/keys");
+const mongoose = require("mongoose");
 
-connectDB();
+const PORT = process.env.PORT || 5000;
 
-const PORT = keys.PORT || 5000;
+// MongoDB connection
+mongoose
+  .connect(process.env.MONGO_URI)
+  .then(() => console.log("MongoDB Connected Successfully"))
+  .catch((err) => console.error(err));
+
+// Root test route
+app.get("/", (req, res) => {
+  res.send("Recipes API is running");
+});
 
 app.listen(PORT, () => {
   console.log(`Server running on port ${PORT}`);
