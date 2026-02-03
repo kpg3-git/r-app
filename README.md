@@ -48,6 +48,27 @@
 - Each endpoint is documented using **Postman Docs**
 - Sample requests and responses are included inside Postman.
 
+## API Screenshots (Postman)
+
+### Create Recipe (POST)
+![Create Recipe](./ss/createRecipe.png)
+
+### Get All Recipes (GET)
+![Get All Recipes](./ss/getAllRecipes.png)
+
+### Get Recipe By ID (GET)
+![Get Recipe By ID](./ss/getRecipeById.png)
+
+### Fully Update Recipe By ID (PUT)
+![Update Recipe PUT](./ss/updateRecipeById-Put.png)
+
+### Partially Update Recipe By ID (PATCH)
+![Update Recipe PATCH](./ss/updateRecipeById-Patch.png)
+
+### Delete Recipe (DELETE)
+![Delete Recipe](./ss/deleteRecipe.png)
+
+
 
 
 
